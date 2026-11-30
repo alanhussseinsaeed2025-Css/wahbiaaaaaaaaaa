@@ -21,7 +21,7 @@ jobs:
 
       # Create the iOS folder
       - name: Create iOS folder
-        run: flutter create --platforms=ios --org com.student --project-name farmproject .
+        run: flutter create --platforms=ios --org com.student --project-name wahbiaaaaaaaaaa .
 
       # Install project packages
       - name: Get packages
